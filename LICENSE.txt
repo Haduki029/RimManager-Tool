@@ -1,0 +1,95 @@
+RimManager 利用条件
+Copyright (c) 2026 Haduki. All rights reserved.
+
+（英語の訳は下にあります。日本語と英語で意味が違うときは、日本語を優先します。）
+
+1. この条件の対象
+   「本ソフトウェア」は、RimManager の実行ファイル（RimManager.exe）、同梱の設定ファイル、ソースコード、文書をいいます。
+   同梱の第三者の部品（THIRD-PARTY-NOTICES.txt に載せた物）は除きます。
+
+2. 正規の入手先
+   正規の本ソフトウェアは、作者（Haduki）が GitHub のリポジトリ Haduki029/RimManager-Tool の Releases
+   （https://github.com/Haduki029/RimManager-Tool/releases）で配る物だけです。
+   ほかから手に入れた物は、改変されていたり、有害な物が混ぜられていたりするおそれがあります。使わないでください。
+   作者は、そうした物についてサポートせず、責任を負いません。
+
+3. してよいこと
+   (a) 個人的で営利でない目的で、自分の PC で使うこと
+   (b) 自分の PC の中で、自分だけが使うために、設定を変えたり改造したりすること
+   (c) 仕組みを知るために、中身を調べること
+
+4. してはいけないこと
+   (a) 再配布すること（そのまま・一部・改変した物のどれも。アップロード、ファイルの共有、他人に渡すことを含みます）
+   (b) 改変した物を、配布・公開すること
+   (c) 売ること、有料で提供すること、商用で使うこと
+   (d) 「RimManager」の名前や作者の名前を、作者の許可なく、改変した物やほかのソフトウェアに使うこと。
+       作者が関わっているように見せること
+   (e) 本ソフトウェアやその一部を使って、他人の PC やアカウントに害を与える物を作ったり配ったりすること
+
+5. 保証しないこと
+   本ソフトウェアは、現状のまま提供します。動作、安全性、目的に合うことを保証しません。
+   RimWorld、Mod、セーブデータ、AI のサービスと組み合わせて使った結果も保証しません。
+
+6. 責任の制限
+   法令で認められる範囲で、作者は、本ソフトウェアを使ったこと・使えなかったことで生じた損害について責任を負いません
+   （データの消失、AI のサービスの料金、アカウントの停止などを含みます）。
+   利用者は、自分が使う AI のサービスの利用規約と料金に、自分で責任を持ちます。
+
+7. 許可の終わり
+   この条件を守らなかったときは、使う許可は自動で終わります。そのときは、本ソフトウェアを削除してください。
+
+8. 第三者の部品
+   同梱の .NET の部品は、それぞれのライセンス（THIRD-PARTY-NOTICES.txt）に従います。この条件は、それらを制限しません。
+
+9. そのほか
+   この条件は日本の法律に従います。作者は、新しい版で、この条件を変えることがあります。
+
+
+------------------------------------------------------------------------------
+RimManager License (English translation. If the meanings differ, the Japanese text above prevails.)
+Copyright (c) 2026 Haduki. All rights reserved.
+
+1. Scope
+   "The Software" means the RimManager executable (RimManager.exe), the bundled configuration files,
+   the source code and the documents. Bundled third-party components (listed in THIRD-PARTY-NOTICES.txt) are excluded.
+
+2. Official source
+   The only genuine copies of the Software are those distributed by the author (Haduki) on the Releases page
+   of the GitHub repository Haduki029/RimManager-Tool (https://github.com/Haduki029/RimManager-Tool/releases).
+   Copies obtained elsewhere may have been modified or may contain harmful code. Do not use them.
+   The author provides no support for, and accepts no responsibility for, such copies.
+
+3. You may
+   (a) use the Software on your own PC for personal, non-commercial purposes;
+   (b) change settings or modify the Software on your own PC, for your own use only;
+   (c) examine the Software to understand how it works.
+
+4. You may not
+   (a) redistribute the Software, in whole or in part, modified or not (including uploading, file sharing
+       or giving it to others);
+   (b) distribute or publish modified versions;
+   (c) sell the Software, offer it for a fee, or use it commercially;
+   (d) use the name "RimManager" or the author's name for modified versions or other software without
+       the author's permission, or suggest that the author is involved;
+   (e) use the Software or any part of it to create or distribute anything that harms other people's
+       computers or accounts.
+
+5. No warranty
+   The Software is provided "as is", without warranty of any kind, including operation, safety or fitness
+   for a particular purpose, and including the results of using it with RimWorld, mods, save data or AI services.
+
+6. Limitation of liability
+   To the maximum extent permitted by law, the author is not liable for any damage arising from the use of,
+   or inability to use, the Software (including loss of data, charges from AI services, or account suspension).
+   You are responsible for complying with the terms and charges of the AI services you use.
+
+7. Termination
+   If you do not comply with these terms, your permission to use the Software ends automatically,
+   and you must delete the Software.
+
+8. Third-party components
+   The bundled .NET components are governed by their own licenses (THIRD-PARTY-NOTICES.txt).
+   These terms do not restrict them.
+
+9. Miscellaneous
+   These terms are governed by the laws of Japan. The author may change these terms in a new version.
