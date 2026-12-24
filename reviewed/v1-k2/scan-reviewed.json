@@ -1,0 +1,271 @@
+RMRT1 k2 8/NWAqMWjGyWUnM2UcNUroOU5sJ8Bdk+LzR8McilG7JclIKDppG9BlzeQC2Ffm+q9uEHe7NEwx401OIVW9rp9A==
+{
+  "format": 1,
+  "serial": 2,
+  "issued": "2026-12-20",
+  "rows": [
+    {
+      "sha256": "5E32F73450A627619656849DB46CE339F7395090ADEACB47EADDFE8BDC7ABABA",
+      "mod": "AegisGuard AntiMalware",
+      "version": "1.1.0",
+      "file": "AegisGuard.dll",
+      "checked": "2026-12-07"
+    },
+    {
+      "sha256": "DED7B7CE8ACD86D9ECB724064DDB5D04A46834F4F9EE880281AA390B360A9AD6",
+      "mod": "Missile Girl - Performance Mod",
+      "version": "1.7.0.0",
+      "file": "UnityStubs.dll",
+      "checked": "2026-12-08"
+    },
+    {
+      "sha256": "DC6CC70FACA73A445A3036270B96219589AF27F1B9F8EB04D3FACF024B6F22AB",
+      "mod": "[WG] WOWGAG's Performance Patch",
+      "version": "1.7（Workshop の更新 2026-12-09 17:56）",
+      "file": "GUIPerformancePatch.dll",
+      "checked": "2026-12-09",
+      "cap": "caution",
+      "note": "この Mod は、Windows の機能（ReadProcessMemory・K32EnumProcessModules・CreateToolhelp32Snapshot）で、プロセスのメモリーとスレッドの一覧を読みます。作者が読んだ範囲では読む相手はゲーム自身のプロセスでしたが、全部は読んでいないので、ほかのプログラムを読まないことまでは保証できません"
+    },
+    {
+      "sha256": "7AECEF4C57331A8AF27711575CCE56B67CA6C4D01DB58539E873D8E39F530C1F",
+      "mod": "[WG] WOWGAG's Performance Patch",
+      "version": "1.6（Workshop の更新 2026-12-09 17:56）",
+      "file": "GUIPerformancePatch.dll",
+      "checked": "2026-12-09",
+      "cap": "caution",
+      "note": "この Mod は、Windows の機能（ReadProcessMemory・K32EnumProcessModules・CreateToolhelp32Snapshot）で、プロセスのメモリーとスレッドの一覧を読みます。作者が読んだ範囲では読む相手はゲーム自身のプロセスでしたが、全部は読んでいないので、ほかのプログラムを読まないことまでは保証できません"
+    },
+    {
+      "sha256": "A6B6D430CFD2446E7FE95B8B5F09DDBF817DB115A8A297B9617F0DE02E2826EC",
+      "mod": "[WG] WOWGAG's Performance Patch",
+      "version": "1.7（Workshop の更新 2026-12-10 14:57）",
+      "file": "GUIPerformancePatch.dll",
+      "checked": "2026-12-10",
+      "cap": "caution",
+      "note": "この Mod は、Windows の機能（ReadProcessMemory・K32EnumProcessModules・CreateToolhelp32Snapshot）で、プロセスのメモリーとスレッドの一覧を読みます。作者が読んだ範囲では読む相手はゲーム自身のプロセスでしたが、全部は読んでいないので、ほかのプログラムを読まないことまでは保証できません"
+    },
+    {
+      "sha256": "4E689FECDE69C0FA4ACBB1D9791FBC48DC86386F1F07340A5D9B9D5430EFCF25",
+      "mod": "[WG] WOWGAG's Performance Patch",
+      "version": "1.6（Workshop の更新 2026-12-10 14:57）",
+      "file": "GUIPerformancePatch.dll",
+      "checked": "2026-12-10",
+      "cap": "caution",
+      "note": "この Mod は、Windows の機能（ReadProcessMemory・K32EnumProcessModules・CreateToolhelp32Snapshot）で、プロセスのメモリーとスレッドの一覧を読みます。作者が読んだ範囲では読む相手はゲーム自身のプロセスでしたが、全部は読んでいないので、ほかのプログラムを読まないことまでは保証できません"
+    },
+    {
+      "sha256": "49A5BC35F99A0A1928E7AE19FCEC9234C8A83F0153BE3644DDD7B2E123251CB3",
+      "mod": "[WG] WOWGAG's Performance Patch",
+      "version": "1.7（Workshop の更新 2026-12-13 15:52）",
+      "file": "GUIPerformancePatch.dll",
+      "checked": "2026-12-13",
+      "cap": "caution",
+      "note": "この Mod は、Windows の機能（ReadProcessMemory・K32EnumProcessModules・CreateToolhelp32Snapshot）で、プロセスのメモリーとスレッドの一覧を読みます。作者が読んだ範囲では読む相手はゲーム自身のプロセスでしたが、全部は読んでいないので、ほかのプログラムを読まないことまでは保証できません"
+    },
+    {
+      "sha256": "00CCE1E9049B47E417ED38F720092A81D9E64F153CE8E1C7243490294B0B151D",
+      "mod": "[WG] WOWGAG's Performance Patch",
+      "version": "1.6（Workshop の更新 2026-12-13 15:52）",
+      "file": "GUIPerformancePatch.dll",
+      "checked": "2026-12-13",
+      "cap": "caution",
+      "note": "この Mod は、Windows の機能（ReadProcessMemory・K32EnumProcessModules・CreateToolhelp32Snapshot）で、プロセスのメモリーとスレッドの一覧を読みます。作者が読んだ範囲では読む相手はゲーム自身のプロセスでしたが、全部は読んでいないので、ほかのプログラムを読まないことまでは保証できません"
+    },
+    {
+      "sha256": "C5369B9FF602A65B69E4191987D9EA73F8D8868F4372F0778CAB28AED609C7B0",
+      "mod": "[WG] WOWGAG's Performance Patch",
+      "version": "1.7（Workshop の更新 2026-12-16 03:29）",
+      "file": "GUIPerformancePatch.dll",
+      "checked": "2026-12-16",
+      "cap": "caution",
+      "note": "この Mod は、Windows の機能（ReadProcessMemory・K32EnumProcessModules・CreateToolhelp32Snapshot）で、プロセスのメモリーとスレッドの一覧を読みます。作者が読んだ範囲では読む相手はゲーム自身のプロセスでしたが、全部は読んでいないので、ほかのプログラムを読まないことまでは保証できません"
+    },
+    {
+      "sha256": "69F59EF0CE84A4B4A233122E64DE82231CF6C8226C39FD604DCF13D368AC0104",
+      "mod": "[WG] WOWGAG's Performance Patch",
+      "version": "1.6（Workshop の更新 2026-12-16 03:29）",
+      "file": "GUIPerformancePatch.dll",
+      "checked": "2026-12-16",
+      "cap": "caution",
+      "note": "この Mod は、Windows の機能（ReadProcessMemory・K32EnumProcessModules・CreateToolhelp32Snapshot）で、プロセスのメモリーとスレッドの一覧を読みます。作者が読んだ範囲では読む相手はゲーム自身のプロセスでしたが、全部は読んでいないので、ほかのプログラムを読まないことまでは保証できません"
+    },
+    {
+      "sha256": "12D0A079D9A7DE569986641610F7AEB354AB85F6FF08C288C1C30C5EFFDAC733",
+      "mod": "Brrainz CrossPromotion",
+      "version": "1.7（1.1.1.0+4c09b42）",
+      "file": "CrossPromotion.dll",
+      "checked": "2026-12-10"
+    },
+    {
+      "sha256": "5211D20F7587B59629103211D75E67AAFB020362AB8DADD723667787872DC754",
+      "mod": "Brrainz CrossPromotion",
+      "version": "1.7（1.1.1.0+4c09b42）",
+      "file": "CrossPromotion.dll!Brrainz.CrossPromotionSteam.dll",
+      "checked": "2026-12-10"
+    },
+    {
+      "sha256": "804C40EC5EFB39AEA8C6A3E330B2351D3B864A2E3FAC23383AB520B4FD4F5734",
+      "mod": "Brrainz CrossPromotion",
+      "version": "1.7（1.1.1.0+4c09b42）",
+      "file": "CrossPromotion.dll!Brrainz.CrossPromotionSteamDeck.dll",
+      "checked": "2026-12-10"
+    },
+    {
+      "sha256": "BD531AF4658BFCF506A49C52679D9D42D04C66402EEA36302571C6A933186FAF",
+      "mod": "Brrainz CrossPromotion",
+      "version": "1.4（1.1.1.0+449adee）",
+      "file": "CrossPromotion.dll",
+      "checked": "2026-12-10"
+    },
+    {
+      "sha256": "1AF77F846E2D40FD61AF3707C1EFB589D52AD64FDD876A47AABFA99457E62610",
+      "mod": "Brrainz CrossPromotion",
+      "version": "1.4（1.1.1.0+449adee）",
+      "file": "CrossPromotion.dll!Brrainz.CrossPromotionSteam.dll",
+      "checked": "2026-12-10"
+    },
+    {
+      "sha256": "D981E22499F0EF22DD52855B3514E441798B154A08FC1C57474F014D4F497038",
+      "mod": "Brrainz CrossPromotion",
+      "version": "1.4（1.1.1.0+449adee）",
+      "file": "CrossPromotion.dll!Brrainz.CrossPromotionSteamDeck.dll",
+      "checked": "2026-12-10"
+    },
+    {
+      "sha256": "7EE6C1654274640BF477AE3837799C35CFAED4214FE795821FAEF3EFCB69F4DF",
+      "mod": "Brrainz CrossPromotion",
+      "version": "1.4（1.1.1.0）",
+      "file": "CrossPromotion.dll",
+      "checked": "2026-12-10"
+    },
+    {
+      "sha256": "04990F0C2A0879A47C70DB0BA9B8EF9C351630737D1F10E0F73DEDA6D0AE90C7",
+      "mod": "Brrainz CrossPromotion",
+      "version": "1.4（1.1.1.0）",
+      "file": "CrossPromotion.dll!Brrainz.CrossPromotionSteam.dll",
+      "checked": "2026-12-10"
+    },
+    {
+      "sha256": "33F12DCB348E856A630250C3FFEF0FC882B50A06F5A3829ED6A39EFF80FCE500",
+      "mod": "Brrainz CrossPromotion",
+      "version": "1.4（1.1.1.0）",
+      "file": "CrossPromotion.dll!Brrainz.CrossPromotionSteamDeck.dll",
+      "checked": "2026-12-10"
+    },
+    {
+      "sha256": "18B25446CE4E6B9A63BC36FF58E7B524E6C4EF472D698DB19444F68B5567E61C",
+      "mod": "Brrainz CrossPromotion",
+      "version": "1.3（1.0.0.0）",
+      "file": "CrossPromotion.dll",
+      "checked": "2026-12-10"
+    },
+    {
+      "sha256": "2D10AD114836B05A70CBBF947ABE972204AC35038AE70683FFCE235B144D0513",
+      "mod": "Brrainz CrossPromotion",
+      "version": "1.3（1.0.0.0）",
+      "file": "CrossPromotion.dll!Brrainz.CrossPromotionSteam.dll",
+      "checked": "2026-12-10"
+    },
+    {
+      "sha256": "B5227F43F978D60DCEDFF3A16C3884B7C707773ECF7222353D2F2E5CD9E4F644",
+      "mod": "Brrainz CrossPromotion",
+      "version": "1.3（1.0.0.0）",
+      "file": "CrossPromotion.dll!Brrainz.CrossPromotionSteamDeck.dll",
+      "checked": "2026-12-10"
+    },
+    {
+      "sha256": "8BAD9C2EB1CB7D2735AEF9DDFB209F422C257DA14A4740A0F99F9EF7363386D7",
+      "mod": "HugsLib",
+      "version": "1.6（HugsLib 12.0.0）",
+      "file": "HugsLib.dll",
+      "checked": "2026-12-15"
+    },
+    {
+      "sha256": "492D8557D08166E4DF8D818DEE9F21B57996AE3667D9D51213971C6788420312",
+      "mod": "HugsLib",
+      "version": "1.1（HugsLib 7.2.1）",
+      "file": "HugsLib.dll",
+      "checked": "2026-12-16"
+    },
+    {
+      "sha256": "17200B5FCEDC5F0CD4E9A881A4F381F3CA12768CD9B90E284D4862CB6FC8B8CD",
+      "mod": "HugsLib",
+      "version": "1.2（HugsLib 8.0.1）",
+      "file": "HugsLib.dll",
+      "checked": "2026-12-16"
+    },
+    {
+      "sha256": "B3D29131CE72FCBC6CB58B8EC5AE946FAB723F612E715D109A82CE802980F454",
+      "mod": "HugsLib",
+      "version": "1.3（HugsLib 9.0.1）",
+      "file": "HugsLib.dll",
+      "checked": "2026-12-16"
+    },
+    {
+      "sha256": "F2426E9DBA30044830052646A96EC73A2C087AA6D29D874BFF026E789207E927",
+      "mod": "HugsLib",
+      "version": "1.4（HugsLib 10.0.1）",
+      "file": "HugsLib.dll",
+      "checked": "2026-12-16"
+    },
+    {
+      "sha256": "07019214D146EBBE5D3482547F717D58DCC899EB6891B698DD4FBF779B6B2A0C",
+      "mod": "HugsLib",
+      "version": "1.5（HugsLib 11.0.5）",
+      "file": "HugsLib.dll",
+      "checked": "2026-12-16"
+    },
+    {
+      "sha256": "52844FA61B6072D4C7E2D80AA9FFF3056A902FA8BAEA1473F19D808495D9F188",
+      "mod": "HugsLib",
+      "version": "1.0（HugsLib 6.1.3。ルートの Assemblies）",
+      "file": "HugsLib.dll",
+      "checked": "2026-12-16"
+    },
+    {
+      "sha256": "27213FD7B72F1D98E93211C20A4181C99ACEADEB733A377FCEB21611CF021075",
+      "mod": "[WG] WOWGAG's Performance Patch",
+      "version": "1.7（Workshop の更新 2026-12-19 19:43）",
+      "file": "GUIPerformancePatch.dll",
+      "checked": "2026-12-20",
+      "cap": "caution",
+      "note": "この Mod は、Windows の機能（ReadProcessMemory・K32EnumProcessModules・CreateToolhelp32Snapshot）で、プロセスのメモリーとスレッドの一覧を読みます。作者が読んだ範囲では読む相手はゲーム自身のプロセスでしたが、全部は読んでいないので、ほかのプログラムを読まないことまでは保証できません"
+    },
+    {
+      "sha256": "3DE5AF819066262EC8785EE40F60F742A59A49B4EF817DE47BAE6D6BF241341E",
+      "mod": "RimThreaded Overclocked",
+      "version": "1.7（Workshop の更新 2026-12-13 18:53）",
+      "file": "RimThreaded.dll",
+      "checked": "2026-12-20"
+    },
+    {
+      "sha256": "5794A1FDC70DE7F4D21A020194E63376CF25AE6884FC5B8682E02174C9D36C83",
+      "mod": "Map Preview",
+      "version": "1.7（Workshop の更新 2026-12-06 21:18）",
+      "file": "HugsLogPublisher.dll",
+      "checked": "2026-12-20"
+    },
+    {
+      "sha256": "98233E9DCB612DF9E4B6A22A0F0948960FCCFC8DB23036C2F2883AA4EB6F4C75",
+      "mod": "Log Publisher from HugsLib",
+      "version": "1.7（Workshop の更新 2026-12-06 21:18）",
+      "file": "HugsLogPublisher.dll",
+      "checked": "2026-12-20"
+    },
+    {
+      "sha256": "D271E1FAA3F132F593F49A5DDD9B0278FC87635B3250A20D7A8988BD704AE1F5",
+      "mod": "Vehicle Framework",
+      "version": "1.7（Workshop の更新 2026-11-18 09:55）",
+      "file": "UpdateLogTool.dll",
+      "checked": "2026-12-20"
+    },
+    {
+      "sha256": "F89B8D7858D50249F7016BE40682BC78A227E51EB922D0083FC3617504D9EE01",
+      "mod": "RimThemes",
+      "version": "1.6（Workshop の更新 2025-07-25 07:26）",
+      "file": "RimThemes.dll",
+      "checked": "2026-12-20"
+    }
+  ]
+}
