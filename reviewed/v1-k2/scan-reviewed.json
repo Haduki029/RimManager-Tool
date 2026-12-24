@@ -1,8 +1,8 @@
-RMRT1 k2 8/NWAqMWjGyWUnM2UcNUroOU5sJ8Bdk+LzR8McilG7JclIKDppG9BlzeQC2Ffm+q9uEHe7NEwx401OIVW9rp9A==
+RMRT1 k2 k08fTet2w5WfKzdPipIWJrwhJSZS0SApda1KSYcXa+MmUBO8Yp2HIQRkOPZIw/OPBPcxIJVbSL9B0vgeCLU5OQ==
 {
   "format": 1,
-  "serial": 2,
-  "issued": "2026-12-20",
+  "serial": 3,
+  "issued": "2026-12-24",
   "rows": [
     {
       "sha256": "5E32F73450A627619656849DB46CE339F7395090ADEACB47EADDFE8BDC7ABABA",
@@ -266,6 +266,96 @@ RMRT1 k2 8/NWAqMWjGyWUnM2UcNUroOU5sJ8Bdk+LzR8McilG7JclIKDppG9BlzeQC2Ffm+q9uEHe7N
       "version": "1.6（Workshop の更新 2025-07-25 07:26）",
       "file": "RimThemes.dll",
       "checked": "2026-12-20"
+    },
+    {
+      "sha256": "D035A617738495BA43961ABAFFAD5639062B10B9855505786EABE07FA71B460F",
+      "mod": "[WG] WOWGAG's Performance Patch",
+      "version": "1.7（Workshop の更新 2026-12-24 01:29）",
+      "file": "WPP.dll",
+      "checked": "2026-12-24",
+      "cap": "caution",
+      "note": "この Mod は、Windows の機能（ReadProcessMemory・K32EnumProcessModules・CreateToolhelp32Snapshot）で、プロセスのメモリーとスレッドの一覧を読みます。作者が読んだ範囲では読む相手はゲーム自身のプロセスでしたが、全部は読んでいないので、ほかのプログラムを読まないことまでは保証できません"
+    },
+    {
+      "sha256": "DB55CD5BAF3C06C25DF42AF3CA406E4E38F4105547B4A1827B0DE0F793393511",
+      "mod": "RimThemes",
+      "version": "1.7（Workshop の更新 2026-12-22 09:33）",
+      "file": "RimThemes.dll",
+      "checked": "2026-12-24"
+    },
+    {
+      "sha256": "321CD68B0F35E370A524C1EB2AFB543A052D4ED6BB6A340FFF88F87053698977",
+      "mod": "Vehicle Framework",
+      "version": "1.7（Workshop の更新 2026-11-18 09:55）",
+      "file": "SmashTools.dll",
+      "checked": "2026-12-24"
+    },
+    {
+      "sha256": "C198CCE56B9733E1FC4489D1A6F676DA0D4B75A78A5F499A4E37B1F94E341D62",
+      "mod": "A RimWorld of Magic: Aetheric",
+      "version": "1.7（Workshop の更新 2026-12-24 05:14）",
+      "file": "TorannMagic.dll",
+      "checked": "2026-12-24"
+    },
+    {
+      "sha256": "81ACA1F9316E1186EE15A2D14406C6C64869AA5C28D06E0A23DC26E7A49969B3",
+      "mod": "RimTalk",
+      "version": "1.6（Workshop の更新 2026-12-10 03:46）",
+      "file": "RimTalk.dll",
+      "checked": "2026-12-24",
+      "note": "Player2 のログインを使うと、サーバーから届いた URL を確かめずに開きます。RimManager の中継につなげば、このログインは要りません。中継を使うことをおすすめします"
+    },
+    {
+      "sha256": "A9B220631B35B3AAB5A6CC8181654C3CE39E070C5846FB0312B12D57DB9A6825",
+      "mod": "RimThemes",
+      "version": "1.5（ファイルの日付 2025-07-25 07:26）",
+      "file": "RimThemes.dll",
+      "checked": "2026-12-24"
+    },
+    {
+      "sha256": "B911BF8762560CB13823311D52DDEB145CEDC184708580D3617418A7237215CB",
+      "mod": "RimThemes",
+      "version": "1.4（ファイルの日付 2025-07-25 07:26）",
+      "file": "RimThemes.dll",
+      "checked": "2026-12-24"
+    },
+    {
+      "sha256": "4946C450C43D3F52EF947721A60D8BD16076386DED0DBB2FBDAECF2FA27137B8",
+      "mod": "RimThemes",
+      "version": "1.3（ファイルの日付 2025-07-25 07:26）",
+      "file": "RimThemes.dll",
+      "checked": "2026-12-24"
+    },
+    {
+      "sha256": "669F55506AA38385D379F33F470CD285DA76D2D69222DBF768DBF2BD30052B02",
+      "mod": "RimThemes",
+      "version": "1.2・1.1（ファイルの日付 2025-07-25 07:26）",
+      "file": "RimThemes.dll",
+      "checked": "2026-12-24"
+    },
+    {
+      "sha256": "993FB11BD603BC400AA8E1F57FDC0089C784F3508B67CC6E82C8BBD8E9653044",
+      "mod": "RimTalk",
+      "version": "1.5（ファイルの日付 2026-12-10 03:46）",
+      "file": "RimTalk.dll",
+      "checked": "2026-12-24",
+      "note": "Player2 のログインを使うと、サーバーから届いた URL を確かめずに開きます。RimManager の中継につなげば、このログインは要りません。中継を使うことをおすすめします"
+    },
+    {
+      "sha256": "502F54CBDF94863721E636F62FF32821119BC54E04C8A2C615863F870B473D72",
+      "mod": "RimTalk",
+      "version": "1.3.3 の 1.6（ファイルの日付 2026-10-13 06:38）",
+      "file": "RimTalk.dll",
+      "checked": "2026-12-24",
+      "note": "Player2 のログインを使うと、サーバーから届いた URL を確かめずに開きます。RimManager の中継につなげば、このログインは要りません。中継を使うことをおすすめします"
+    },
+    {
+      "sha256": "13A259F3A2DE8A8579FECEC224A5582968AD5CEA1A2FB89A0CE905793303B7F9",
+      "mod": "RimTalk",
+      "version": "1.3.3 の 1.5（ファイルの日付 2026-10-16 23:30）",
+      "file": "RimTalk.dll",
+      "checked": "2026-12-24",
+      "note": "Player2 のログインを使うと、サーバーから届いた URL を確かめずに開きます。RimManager の中継につなげば、このログインは要りません。中継を使うことをおすすめします"
     }
   ]
 }
