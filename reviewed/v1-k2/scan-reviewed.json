@@ -1,8 +1,8 @@
-RMRT1 k2 k08fTet2w5WfKzdPipIWJrwhJSZS0SApda1KSYcXa+MmUBO8Yp2HIQRkOPZIw/OPBPcxIJVbSL9B0vgeCLU5OQ==
+RMRT1 k2 7+Mr1hvEeqAwOS3sxxS2aD1kcBy0AjpIIx33Ht/FmpJVjKD6TT77QO1utP6LxE+YqjRuufNpn3+2qv9vWpPesg==
 {
   "format": 1,
-  "serial": 3,
-  "issued": "2026-12-24",
+  "serial": 4,
+  "issued": "2026-12-25",
   "rows": [
     {
       "sha256": "5E32F73450A627619656849DB46CE339F7395090ADEACB47EADDFE8BDC7ABABA",
@@ -303,7 +303,7 @@ RMRT1 k2 k08fTet2w5WfKzdPipIWJrwhJSZS0SApda1KSYcXa+MmUBO8Yp2HIQRkOPZIw/OPBPcxIJV
       "version": "1.6（Workshop の更新 2026-12-10 03:46）",
       "file": "RimTalk.dll",
       "checked": "2026-12-24",
-      "note": "Player2 のログインを使うと、サーバーから届いた URL を確かめずに開きます。RimManager の中継につなげば、このログインは要りません。中継を使うことをおすすめします"
+      "note": "会話に外部の AI サービス「Player2」を使わない方は、何もしなくて大丈夫です。使う方へ: RimTalk の設定で「無料APIキーを取得」を押すと、届いた URL を、Player2 のページか確かめずにブラウザで開きます（ふつうはログインのページが開くだけです）。気になる場合は、Player2 の代わりに RimManager の中継につなぐと、このボタンを押さずに使えます"
     },
     {
       "sha256": "A9B220631B35B3AAB5A6CC8181654C3CE39E070C5846FB0312B12D57DB9A6825",
@@ -339,7 +339,7 @@ RMRT1 k2 k08fTet2w5WfKzdPipIWJrwhJSZS0SApda1KSYcXa+MmUBO8Yp2HIQRkOPZIw/OPBPcxIJV
       "version": "1.5（ファイルの日付 2026-12-10 03:46）",
       "file": "RimTalk.dll",
       "checked": "2026-12-24",
-      "note": "Player2 のログインを使うと、サーバーから届いた URL を確かめずに開きます。RimManager の中継につなげば、このログインは要りません。中継を使うことをおすすめします"
+      "note": "会話に外部の AI サービス「Player2」を使わない方は、何もしなくて大丈夫です。使う方へ: RimTalk の設定で「無料APIキーを取得」を押すと、届いた URL を、Player2 のページか確かめずにブラウザで開きます（ふつうはログインのページが開くだけです）。気になる場合は、Player2 の代わりに RimManager の中継につなぐと、このボタンを押さずに使えます"
     },
     {
       "sha256": "502F54CBDF94863721E636F62FF32821119BC54E04C8A2C615863F870B473D72",
@@ -347,7 +347,7 @@ RMRT1 k2 k08fTet2w5WfKzdPipIWJrwhJSZS0SApda1KSYcXa+MmUBO8Yp2HIQRkOPZIw/OPBPcxIJV
       "version": "1.3.3 の 1.6（ファイルの日付 2026-10-13 06:38）",
       "file": "RimTalk.dll",
       "checked": "2026-12-24",
-      "note": "Player2 のログインを使うと、サーバーから届いた URL を確かめずに開きます。RimManager の中継につなげば、このログインは要りません。中継を使うことをおすすめします"
+      "note": "会話に外部の AI サービス「Player2」を使わない方は、何もしなくて大丈夫です。使う方へ: RimTalk の設定で「無料APIキーを取得」を押すと、届いた URL を、Player2 のページか確かめずにブラウザで開きます（ふつうはログインのページが開くだけです）。気になる場合は、Player2 の代わりに RimManager の中継につなぐと、このボタンを押さずに使えます"
     },
     {
       "sha256": "13A259F3A2DE8A8579FECEC224A5582968AD5CEA1A2FB89A0CE905793303B7F9",
@@ -355,7 +355,7 @@ RMRT1 k2 k08fTet2w5WfKzdPipIWJrwhJSZS0SApda1KSYcXa+MmUBO8Yp2HIQRkOPZIw/OPBPcxIJV
       "version": "1.3.3 の 1.5（ファイルの日付 2026-10-16 23:30）",
       "file": "RimTalk.dll",
       "checked": "2026-12-24",
-      "note": "Player2 のログインを使うと、サーバーから届いた URL を確かめずに開きます。RimManager の中継につなげば、このログインは要りません。中継を使うことをおすすめします"
+      "note": "会話に外部の AI サービス「Player2」を使わない方は、何もしなくて大丈夫です。使う方へ: RimTalk の設定で「無料APIキーを取得」を押すと、届いた URL を、Player2 のページか確かめずにブラウザで開きます（ふつうはログインのページが開くだけです）。気になる場合は、Player2 の代わりに RimManager の中継につなぐと、このボタンを押さずに使えます"
     }
   ]
 }
