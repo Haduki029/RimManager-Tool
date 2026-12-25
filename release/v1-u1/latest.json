@@ -1,0 +1,23 @@
+RMRM1 u1 4ZAmJ9V9x1Lxg8q0bYKfRUZsHDXGLnsQFsuxXMzYTHnmIjQ6E3Xskivo5qSwocnlMNw6+JOOaMEjtkuCPWyCGA==
+{
+  "format": 1,
+  "serial": 3,
+  "version": "1.0.0-beta.15",
+  "issued": "2026-12-25",
+  "zipName": "RimManager-1.0.0-beta.15.zip",
+  "zipSha256": "D39C4F456860354BAB11B4EFA37345CBC6B1F64604E55898BE1B9815EE15AEF7",
+  "zipBytes": 77808403,
+  "notes": [
+    "RimManager を画面から更新できるようにしました。「設定」の「更新を確認…」を押すと、接続先（GitHub）を見せて 2 回確かめてから、新しい版に入れ替えて起動し直します。設定と API キーは残り、失敗したら元の版に戻します。押すまで通信しません。この版へは手で入れ替えてください（ボタンで更新できるのは、この次の版からです）",
+    "「プリセット」の画面を作り直しました。いまのゲームの構成とプリセットの違いをいつも出し、「新しく保存」「上書き」「コピーを作る」「ゲームに反映する」を分けました。反映の前に変わる Mod を見せ、直後なら「元に戻す」で戻せます。前のプリセットはそのまま使えます",
+    "作者が中身を確かめた DLL の一覧（表）を、RimManager の新しい版を待たずに受け取れるようにしました（「Mod の検査」の「表を取得…」）。作者の署名を確かめてから使います。Mod の一覧や PC の情報は送りません",
+    "Mod の検査の途中で、見終えた Mod の数・いま見ている Mod・経過時間を出すようにしました",
+    "Mod の検査の結果の一覧を、Mod の名前でも絞り込めるようにしました",
+    "「Mod のローカル版」に検索欄を足しました（名前・Workshop の番号・packageId）",
+    "RimWorld 1.7 に対応した Mod に「旧版」と誤って出ることがあるのを直しました",
+    "文字列を隠した（難読化した）DLL でも、検査が文字列を戻せたときは、戻して調べた数を書くようにしました（判定は変わりません）",
+    "確かめた版の表に、WOWGAG's Performance Patch の 12-19 と 12-24 の版・RimThreaded Overclocked・Map Preview・Log Publisher from HugsLib・Vehicle Framework・RimThemes・RimTalk・A RimWorld of Magic: Aetheric を、公式の配布物の表に Harmony 3.0.0-rc.11 と Newtonsoft.Json 13.0.4 を足しました",
+    "規則のファイル（scan-rules.json）も変わりました。zip の中のファイルをすべて入れ替えてください。最初の検査では、すべての DLL を読み直します",
+    "RimManager.exe に入れている .NET を、セキュリティの修正版の 10.0.16（Microsoft が 12 月 8 日に公開）に上げました"
+  ]
+}
